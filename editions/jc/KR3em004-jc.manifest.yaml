@@ -1,0 +1,357 @@
+canonical_identifier: bkk:krp/KR3em004/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3em004/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 眼科秘訣
+  identifiers:
+    krp: KR3em004
+  tags:
+    kr-categories: KR3em
+  source:
+    repository: tls-texts
+    path: data/tls/KR3em004.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3em004_000-jc.yaml, hash: 'sha256:b72510bafbed20a15114e39f2c7574a27a3d02dc387109de918c0ae7c04782df'}
+  - {seq: 1, filename: KR3em004_001-jc.yaml, hash: 'sha256:4b290a6caaa3f411c6c269cf57fb89ec89942b87ccfcbc0dce18d44083fc2898'}
+  - {seq: 2, filename: KR3em004_002-jc.yaml, hash: 'sha256:0ae8b9b8e48d08e119ba076ecf622b6a4504eab9871162bc0605125b1428a4c3'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3em004_000-jc.markers.yaml, hash: 'sha256:b54c35fe2279b3c903d9c5d6144febe393454c54eeb5ddf530d76a7a24acfd50'}
+  - {seq: 1, role: markers, filename: assets/KR3em004_001-jc.markers.yaml, hash: 'sha256:d5a225fc4282c3c81533271d7f76f62cc59a51bbc9586132f162f87ffaea908e'}
+  - {seq: 2, role: markers, filename: assets/KR3em004_002-jc.markers.yaml, hash: 'sha256:95f5843c782f93c26d0878dbb4f80abab8e5104526b3569508149f974b005f7b'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3em004_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 89
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3em004_jc_000-d3.h1s1
+    span:
+    - front
+    - 89
+    - 443
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3em004_jc_000-d4.h1s1
+    span:
+    - front
+    - 443
+    - 780
+  label: 刻孫真人眼科秘訣序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3em004_jc_001-d5.h1s1
+    span:
+    - body
+    - 0
+    - 3929
+  label: 卷之一
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3em004_jc_001-d5d2
+    span:
+    - body
+    - 3
+    - 3929
+  label: 孫真人眼科總理七十二症秘訣
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3em004_jc_001-d5.d2d10
+    span:
+    - body
+    - 431
+    - 501
+  label: 沖和湯
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3em004_jc_001-d5.d2d11
+    span:
+    - body
+    - 501
+    - 640
+  label: 玄靈聖方
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3em004_jc_001-d5.d2d12
+    span:
+    - body
+    - 640
+    - 693
+  label: 制爐甘石藥
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3em004_jc_001-d5.d2d13
+    span:
+    - body
+    - 693
+    - 983
+  label: 開明湯
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3em004_jc_001-d5.d2d14
+    span:
+    - body
+    - 983
+    - 1135
+  label: 十大將軍沖翳散
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3em004_jc_001-d5.d2d15
+    span:
+    - body
+    - 1135
+    - 1929
+  label: 揭障丹
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3em004_jc_001-d5.d2d16
+    span:
+    - body
+    - 1929
+    - 2014
+  label: 十二將軍二聖散論
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3em004_jc_001-d5.d2d17
+    span:
+    - body
+    - 2014
+    - 2176
+  label: 二聖散
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3em004_jc_001-d5.d2d18
+    span:
+    - body
+    - 2176
+    - 2398
+  label: 掃霧丹
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3em004_jc_001-d5.d2d19
+    span:
+    - body
+    - 2398
+    - 3020
+  label: 制蕤仁之法
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3em004_jc_001-d5.d2d20
+    span:
+    - body
+    - 3020
+    - 3218
+  label: 大決明散
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3em004_jc_001-d5.d2d21
+    span:
+    - body
+    - 3218
+    - 3349
+  label: 賽寶丹
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3em004_jc_001-d5.d2d22
+    span:
+    - body
+    - 3349
+    - 3544
+  label: 調合賽寶丹法
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3em004_jc_001-d5.d2d23
+    span:
+    - body
+    - 3544
+    - 3809
+  label: 補腦還精丸
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3em004_jc_001-d5.d2d24
+    span:
+    - body
+    - 3809
+    - 3929
+  label: 外治爛弦迎風有淚方
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3em004_jc_002-d6.h1s1
+    span:
+    - body
+    - 0
+    - 3868
+  label: 卷之二
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3em004_jc_002-d6d2
+    span:
+    - body
+    - 3
+    - 3868
+  label: 注孫真人眼科秘訣後
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3em004_jc_002-d6.d2d6
+    span:
+    - body
+    - 72
+    - 787
+  label: 羌活勝風湯
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3em004_jc_002-d6.d2d7
+    span:
+    - body
+    - 787
+    - 870
+  label: 口含葦筒法
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3em004_jc_002-d6.d2d8
+    span:
+    - body
+    - 870
+    - 1178
+  label: 辨點眼法
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3em004_jc_002-d6.d2d9
+    span:
+    - body
+    - 1178
+    - 1399
+  label: 滋腎明目丸
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3em004_jc_002-d6.d2d10
+    span:
+    - body
+    - 1399
+    - 1566
+  label: 外障四十九種有不宜吹者開後
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3em004_jc_002-d6.d2d11
+    span:
+    - body
+    - 1566
+    - 1803
+  label: 內障二十三候有不宜吹者開後
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3em004_jc_002-d6.d2d12
+    span:
+    - body
+    - 1803
+    - 1883
+  label: 左歸丸方
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3em004_jc_002-d6.d2d13
+    span:
+    - body
+    - 1883
+    - 3123
+  label: 論退翳之法
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3em004_jc_002-d6.d2d14
+    span:
+    - body
+    - 3123
+    - 3309
+  label: 杞實粥方
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3em004_jc_002-d6.d2d15
+    span:
+    - body
+    - 3309
+    - 3733
+  label: 豬肝脯
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3em004_jc_002-d6.d2d16
+    span:
+    - body
+    - 3733
+    - 3868
+  label: 熏法
+  type: section
+  level: 3
+hash: sha256:49d61a1836c69380be2ccac9716267999dda0f7481bb54a03aa8643dd4171d2f
