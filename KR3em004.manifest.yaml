@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3em004/v1
 canonical_location: https://kanripo.org/bkk/KR3em004/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 眼科秘訣
   identifiers:
@@ -16,13 +16,13 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3em004_000.yaml, hash: 'sha256:b72510bafbed20a15114e39f2c7574a27a3d02dc387109de918c0ae7c04782df'}
-  - {seq: 1, filename: KR3em004_001.yaml, hash: 'sha256:4b290a6caaa3f411c6c269cf57fb89ec89942b87ccfcbc0dce18d44083fc2898'}
-  - {seq: 2, filename: KR3em004_002.yaml, hash: 'sha256:0ae8b9b8e48d08e119ba076ecf622b6a4504eab9871162bc0605125b1428a4c3'}
+  - {seq: 0, filename: KR3em004_000.yaml, hash: 'sha256:ef79b36aa0564d451a8389094f0ed32866ca3bf9d3da5f8310f2d1d6f7464900'}
+  - {seq: 1, filename: KR3em004_001.yaml, hash: 'sha256:9b31e4a7ca9006161c32709cd20bb6345bfec799c46ea1e2f74cccb183f82242'}
+  - {seq: 2, filename: KR3em004_002.yaml, hash: 'sha256:5997d0320663eab25fbf70c7135d78c6670cf52792ae67f0e5ce52f0835b6397'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3em004_000.markers.yaml, hash: 'sha256:336617c4dd84aa7ad822ea1533211483326a88e751bf61a6e41af71875dfeeb3'}
-  - {seq: 1, role: markers, filename: assets/KR3em004_001.markers.yaml, hash: 'sha256:9f22add982d8190c5bceb58377c0eb894cd98377175671df180c8c8278e1f2ee'}
-  - {seq: 2, role: markers, filename: assets/KR3em004_002.markers.yaml, hash: 'sha256:ba70563168e2297eb06e6799ad84b4062c925a96894b7934d6c4db70fbf670d7'}
+  - {seq: 0, role: markers, filename: assets/KR3em004_000.markers.yaml, hash: 'sha256:80b03b5369109adec24773116ba9b43a1f941aacdf09fd08cb43e7e9a00f8db1'}
+  - {seq: 1, role: markers, filename: assets/KR3em004_001.markers.yaml, hash: 'sha256:a2f6be002e8975c01e0526a386662d0c4c1758d80ae7925436539b66fcb5c328'}
+  - {seq: 2, role: markers, filename: assets/KR3em004_002.markers.yaml, hash: 'sha256:07d32db783f4693b32c31452b14e6cf1b1e43782e15942e16b8cfc95cac45bc0'}
 table_of_contents:
 - ref:
     seq: 0
@@ -354,4 +354,7 @@ table_of_contents:
   label: 熏法
   type: section
   level: 3
-hash: sha256:5eeca20938b7c449d20224f120d971964c528faa953e3a295a823239ea5b0a60
+hash: sha256:893235f9e9ab043a69a9ae9d39ed252847692417b34478a81524684bbcaf406a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
