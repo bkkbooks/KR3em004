@@ -21,8 +21,8 @@ assets:
   - {seq: 2, filename: KR3em004_002.yaml, hash: 'sha256:5997d0320663eab25fbf70c7135d78c6670cf52792ae67f0e5ce52f0835b6397'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR3em004_000.markers.yaml, hash: 'sha256:80b03b5369109adec24773116ba9b43a1f941aacdf09fd08cb43e7e9a00f8db1'}
-  - {seq: 1, role: markers, filename: assets/KR3em004_001.markers.yaml, hash: 'sha256:a2f6be002e8975c01e0526a386662d0c4c1758d80ae7925436539b66fcb5c328'}
-  - {seq: 2, role: markers, filename: assets/KR3em004_002.markers.yaml, hash: 'sha256:07d32db783f4693b32c31452b14e6cf1b1e43782e15942e16b8cfc95cac45bc0'}
+  - {seq: 1, role: markers, filename: assets/KR3em004_001.markers.yaml, hash: 'sha256:e0cfe446528da9a2781ed585b4384383736ee810038661923eb7862f50c16ad5'}
+  - {seq: 2, role: markers, filename: assets/KR3em004_002.markers.yaml, hash: 'sha256:525eca498adfb77fdd419f3e028ffb41b399d130f8b16577e0b37e8d8773d585'}
 table_of_contents:
 - ref:
     seq: 0
@@ -354,7 +354,7 @@ table_of_contents:
   label: 熏法
   type: section
   level: 3
-hash: sha256:893235f9e9ab043a69a9ae9d39ed252847692417b34478a81524684bbcaf406a
+hash: sha256:36891c01e8972ed6fe361ef76a2292a4dc5a382347a3d07d6ad5a7771667f1b6
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
