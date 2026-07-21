@@ -16,11 +16,11 @@ metadata:
     short: jc
 assets:
   parts:
-  - {seq: 0, filename: KR3em004_000-jc.yaml, hash: 'sha256:b72510bafbed20a15114e39f2c7574a27a3d02dc387109de918c0ae7c04782df'}
+  - {seq: 0, filename: KR3em004_000-jc.yaml, hash: 'sha256:1830d447029aeb132b925ef17d2db263d0f05d6ad5393e8d3dc3cee8c3009f0a'}
   - {seq: 1, filename: KR3em004_001-jc.yaml, hash: 'sha256:4b290a6caaa3f411c6c269cf57fb89ec89942b87ccfcbc0dce18d44083fc2898'}
   - {seq: 2, filename: KR3em004_002-jc.yaml, hash: 'sha256:0ae8b9b8e48d08e119ba076ecf622b6a4504eab9871162bc0605125b1428a4c3'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3em004_000-jc.markers.yaml, hash: 'sha256:b54c35fe2279b3c903d9c5d6144febe393454c54eeb5ddf530d76a7a24acfd50'}
+  - {seq: 0, role: markers, filename: assets/KR3em004_000-jc.markers.yaml, hash: 'sha256:63f2cfabef18a02774e949c1c539875a4e47d4d7c1cee06b72e7b58f283d711d'}
   - {seq: 1, role: markers, filename: assets/KR3em004_001-jc.markers.yaml, hash: 'sha256:14aa7f5eb5468512db2a8414886ffa79eccae75d8d221701cc18aacc4fffee4c'}
   - {seq: 2, role: markers, filename: assets/KR3em004_002-jc.markers.yaml, hash: 'sha256:771515c359919b33b581f65884520bbe46121729579a8d996ab0475a5d06806b'}
 table_of_contents:
@@ -28,7 +28,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3em004_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 89
   label: 序
@@ -38,7 +38,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3em004_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 89
     - 443
   label: 序
@@ -48,7 +48,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3em004_jc_000-d4.h1s1
     span:
-    - front
+    - body
     - 443
     - 780
   label: 刻孫真人眼科秘訣序
@@ -354,4 +354,4 @@ table_of_contents:
   label: 熏法
   type: section
   level: 3
-hash: sha256:441fe833a7250f3b2c80513442f6205a5c01be6626f23d9465c1bbffb530aa72
+hash: sha256:a1f24a2204d1f8dcf6f65cb681c2c8631446c785556291f571653b64a9e51136

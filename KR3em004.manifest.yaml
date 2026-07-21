@@ -16,11 +16,11 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3em004_000.yaml, hash: 'sha256:ef79b36aa0564d451a8389094f0ed32866ca3bf9d3da5f8310f2d1d6f7464900'}
+  - {seq: 0, filename: KR3em004_000.yaml, hash: 'sha256:442d8bb3f29214dc5b68b1c26824be50fa08c88366ac08f1d6e0e1a1a05d7b6b'}
   - {seq: 1, filename: KR3em004_001.yaml, hash: 'sha256:9b31e4a7ca9006161c32709cd20bb6345bfec799c46ea1e2f74cccb183f82242'}
   - {seq: 2, filename: KR3em004_002.yaml, hash: 'sha256:5997d0320663eab25fbf70c7135d78c6670cf52792ae67f0e5ce52f0835b6397'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3em004_000.markers.yaml, hash: 'sha256:80b03b5369109adec24773116ba9b43a1f941aacdf09fd08cb43e7e9a00f8db1'}
+  - {seq: 0, role: markers, filename: assets/KR3em004_000.markers.yaml, hash: 'sha256:c8372dd85788b8824f4be9fadaa59d5a93c26056c765d592aa5bd301ec33ba65'}
   - {seq: 1, role: markers, filename: assets/KR3em004_001.markers.yaml, hash: 'sha256:e0cfe446528da9a2781ed585b4384383736ee810038661923eb7862f50c16ad5'}
   - {seq: 2, role: markers, filename: assets/KR3em004_002.markers.yaml, hash: 'sha256:525eca498adfb77fdd419f3e028ffb41b399d130f8b16577e0b37e8d8773d585'}
 table_of_contents:
@@ -28,7 +28,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3em004_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 89
   label: 序
@@ -38,7 +38,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3em004_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 89
     - 443
   label: 序
@@ -48,7 +48,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3em004_jc_000-d4.h1s1
     span:
-    - front
+    - body
     - 443
     - 780
   label: 刻孫真人眼科秘訣序
@@ -354,7 +354,7 @@ table_of_contents:
   label: 熏法
   type: section
   level: 3
-hash: sha256:36891c01e8972ed6fe361ef76a2292a4dc5a382347a3d07d6ad5a7771667f1b6
+hash: sha256:6ddcf7a57b26848c049fe3347afcac8a96109b93dc3fdfc101e7d80c204ef2f4
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
